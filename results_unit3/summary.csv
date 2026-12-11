@@ -1,0 +1,25 @@
+Scenario,Configuration,PDR,Service level,Recovery,Lost pkts,Flow rules
+Blackhole (3 captured hubs),Legacy,0.299,0.265,never,922,0.0
+Blackhole (3 captured hubs),SDN,0.979,0.861,6 ticks,28,19.5
+Blackhole (3 captured hubs),SDN + backup,0.979,0.861,6 ticks,28,19.5
+Blackhole (3 captured hubs),SDN + backup + relay,0.979,0.861,6 ticks,28,19.5
+Route poisoning (2 liars),Legacy,0.316,0.29,never,945,0.0
+Route poisoning (2 liars),SDN,0.988,0.909,6 ticks,16,13.5
+Route poisoning (2 liars),SDN + backup,0.988,0.909,6 ticks,16,13.5
+Route poisoning (2 liars),SDN + backup + relay,0.988,0.909,6 ticks,16,13.5
+Jamming zone,Legacy,0.98,0.911,10 ticks,28,0.0
+Jamming zone,SDN,0.99,0.921,5 ticks,14,13.0
+Jamming zone,SDN + backup,0.99,0.921,5 ticks,14,13.0
+Jamming zone,SDN + backup + relay,0.99,0.921,5 ticks,14,13.0
+Targeted destruction (4 top-degree nodes),Legacy,0.979,0.837,10 ticks,28,0.0
+Targeted destruction (4 top-degree nodes),SDN,0.989,0.846,5 ticks,14,15.0
+Targeted destruction (4 top-degree nodes),SDN + backup,0.989,0.846,5 ticks,14,15.0
+Targeted destruction (4 top-degree nodes),SDN + backup + relay,0.989,0.846,5 ticks,14,15.0
+Adaptive attacker (1 capture / 20 ticks),Legacy,0.378,0.29,never,723,0.0
+Adaptive attacker (1 capture / 20 ticks),SDN,0.913,0.341,45 ticks,49,49.0
+Adaptive attacker (1 capture / 20 ticks),SDN + backup,0.913,0.341,45 ticks,49,49.0
+Adaptive attacker (1 capture / 20 ticks),SDN + backup + relay,0.924,0.678,95 ticks,84,74.0
+Controller DoS + destruction (t=90..180),Legacy,0.979,0.837,10 ticks,28,0.0
+Controller DoS + destruction (t=90..180),SDN,0.774,0.662,85 ticks,290,15.0
+Controller DoS + destruction (t=90..180),SDN + backup,0.989,0.846,5 ticks,14,15.0
+Controller DoS + destruction (t=90..180),SDN + backup + relay,0.989,0.846,5 ticks,14,15.0
